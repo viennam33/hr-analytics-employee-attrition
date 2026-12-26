@@ -84,6 +84,10 @@ Average salaries vary by ethnicity: **White employees earn $115K**, compared wit
 
 **Measure success:** Track development participation, promotions, early-career retention, and adjusted pay gaps.
 
+## Limitations & Next Validation
+
+The attrition patterns are observational and do not establish that overtime, travel, or tenure causes employees to leave. Compare overtime-related attrition within job roles and tenure groups, considering both sample sizes and the number of employees affected. Evaluate workload and onboarding pilots using comparable teams and track attrition, overtime, and employee satisfaction over time.
+
 ## How I Built It
 
 **Tools:** Power BI, Power Query, DAX
